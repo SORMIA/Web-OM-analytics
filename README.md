@@ -1,16 +1,80 @@
-# React + Vite
+# ⚽ OM Football Analytics
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Un site web interactif dédié à l'analyse et aux statistiques du football pour l'Olympique de Marseille.
 
-Currently, two official plugins are available:
+## 📋 Description
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Ce projet contient tous les fichiers nécessaires pour un site web complet d'analytics footballistiques, offrant une visualisation de données, des analyses approfondies et un suivi des performances de l'équipe de l'OM.
 
-## React Compiler
+## 🏗️ Structure du Projet
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+src/
+├── components/          # Composants React réutilisables
+│   ├── AnalyticsPreview.jsx    # Aperçu des analyses
+│   ├── BlogFeed.jsx            # Fil de blog/actualités
+│   ├── DataLoadingOverlay.jsx  # Overlay de chargement des données
+│   ├── Footer.jsx              # Pied de page
+│   ├── Hero.jsx                # Section hero
+│   ├── Navbar.jsx              # Barre de navigation
+│   └── TechStack.jsx           # Affichage de la stack technologique
+├── assets/              # Images et ressources statiques
+├── App.jsx             # Composant principal
+├── main.jsx            # Point d'entrée de l'application
+├── App.css             # Styles principaux
+└── index.css           # Styles globaux
+```
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Utilisées
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 18** - Bibliothèque UI
+- **Vite** - Bundler et serveur de développement ultra-rapide
+- **JavaScript/JSX** - Langage de programmation
+- **CSS3** - Styles et mise en page
+
+## 🚀 Installation et Démarrage
+
+### Prérequis
+- Node.js (v16 ou supérieur)
+- npm ou yarn
+
+### Installation
+```bash
+npm install
+```
+
+### Développement
+```bash
+npm run dev
+```
+Le serveur de développement sera accessible à `http://localhost:5173`
+
+### Build pour la production
+```bash
+npm run build
+```
+
+## 📊 Fonctionnalités
+
+- 📈 Visualisation de données footballistiques
+- 📰 Fil d'actualités et blog
+- 🎯 Analyse des performances
+- 📱 Design responsive
+- ⚡ Chargement rapide avec optimisation des données
+
+## 📝 Configuration
+
+- **ESLint** - Linting du code JavaScript
+- **Vite Config** - Configuration du bundler
+
+## 🤝 Contribution
+
+Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request pour améliorer le projet.
+
+## 📄 Licence
+
+À définir selon vos préférences.
+
+---
+
+**Allez l'OM !** ⚽🟠⚪
