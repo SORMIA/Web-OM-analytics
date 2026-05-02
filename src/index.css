@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-azure: #00ABF0;
+  --color-azure-dark: #0088CC;
+  --color-gold: #D4AF37;
+  --color-gold-light: #E5C84A;
+  --color-night: #0A0E1A;
+  --color-night-card: #0F1629;
+  --color-night-hover: #141C35;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'Fira Code', monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0A0E1A;
+  color: white;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #0A0E1A; }
+::-webkit-scrollbar-thumb { background: rgba(0,171,240,0.35); border-radius: 3px; }
+
+/* Shimmer CTA button */
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.btn-shimmer {
+  background: linear-gradient(
+    90deg,
+    #00ABF0 0%,
+    #00ABF0 35%,
+    rgba(255,255,255,0.45) 50%,
+    #00ABF0 65%,
+    #00ABF0 100%
+  );
+  background-size: 200% auto;
+  animation: shimmer 3s linear infinite;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .btn-shimmer { animation: none; background: #00ABF0; }
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
